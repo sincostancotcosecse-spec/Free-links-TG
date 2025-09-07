@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Telegram Groups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container" id="mainContainer">
+  <h1>ফ্রি টেলিগ্রাম গ্রুপ হেয়ার</h1>
+  <p>নিচের বাটনে ক্লিক করলে গ্রুপ লিস্ট দেখা যাবে।</p>
+  <button class="main-btn" onclick="showGroups()">এড দেখুন</button>
+
+  <!-- Adsterra Ad placeholder -->
+  <div id="adContainer" style="margin:15px 0;">
+    <iframe src="YOUR_ADSTERRA_IFRAME_LINK" width="300" height="250" style="border:none;"></iframe>
+  </div>
+
+  <div id="groupList" class="hidden">
+    <div class="group-card">
+      <h3>গ্রুপ ১</h3>
+      <p>💬 টেকনোলজি ও টিপস গ্রুপ।</p>
+      <button onclick="startFlow(1)">জয়েন নাও</button>
+    </div>
+    <div class="group-card">
+      <h3>গ্রুপ ২</h3>
+      <p>📢 খবর ও আপডেটস শেয়ার করা হয়।</p>
+      <button onclick="startFlow(2)">জয়েন নাও</button>
+    </div>
+    <div class="group-card">
+      <h3>গ্রুপ ৩</h3>
+      <p>🎮 গেমিং কমিউনিটি ও আলোচনা।</p>
+      <button onclick="startFlow(3)">জয়েন নাও</button>
+    </div>
+  </div>
+</div>
+
+<div id="flowContainer" class="hidden">
+  <div class="step-box">
+    <h2 id="stepTitle">ধাপ ১</h2>
+    <p id="stepNote">👉 এখানে প্রথম ধাপের নোট থাকবে।</p>
+    <div id="timer" class="timer">10</div>
+    <button id="nextBtn" onclick="nextStep()">পরবর্তী ধাপ</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

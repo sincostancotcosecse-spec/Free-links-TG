@@ -1,0 +1,17 @@
+body {margin:0;font-family:Poppins,Arial,sans-serif;background:linear-gradient(135deg,#6a11cb,#2575fc);display:flex;justify-content:center;align-items:center;min-height:100vh;color:#fff;}
+.container {background: rgba(255,255,255,0.1); padding: 30px; border-radius: 20px; text-align:center; box-shadow:0 8px 30px rgba(0,0,0,0.2); backdrop-filter: blur(12px); width:95%; max-width:500px; margin:20px auto;}
+h1{font-size:26px; margin-bottom:15px; font-weight:700;}
+p{font-size:14px; margin-bottom:20px; opacity:.9;}
+button.main-btn{background:#ff9800; border:none; padding:12px 25px; border-radius:30px; font-size:16px; font-weight:600; color:#fff; cursor:pointer; transition:.3s;}
+button.main-btn:hover{background:#e68900; transform:translateY(-2px);}
+.group-card{background:#fff; color:#222; border-radius:15px; padding:20px; margin-top:15px; box-shadow:0 4px 15px rgba(0,0,0,0.15); text-align:left;}
+.group-card h3{margin:0 0 10px;}
+.group-card p{margin:0 0 15px; font-size:14px; color:#444;}
+.group-card button{background:#2575fc; border:none; padding:8px 18px; border-radius:20px; font-size:14px; color:#fff; cursor:pointer;}
+.hidden{display:none;}
+.step-box{background:rgba(255,255,255,0.1); padding:30px; border-radius:20px; box-shadow:0 8px 30px rgba(0,0,0,0.2); width:90%; max-width:450px; margin:20px auto; text-align:center;}
+.step-box h2{margin-bottom:15px; font-size:22px;}
+.step-box p{font-size:15px; margin-bottom:20px;}
+.timer{font-size:20px; font-weight:bold; color:yellow; margin-bottom:15px;}
+.step-box button{background:#ff5722; border:none; padding:10px 20px; border-radius:25px; font-size:15px; font-weight:600; color:#fff; cursor:pointer; display:none;}
+.step-box button:hover{background:#e64a19;}

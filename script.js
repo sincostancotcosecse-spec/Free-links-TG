@@ -1,0 +1,7 @@
+var steps=[{title:"ধাপ ১",note:"👉 এখানে প্রথম ধাপের নোট থাকবে."},{title:"ধাপ ২",note:"📌 এখানে দ্বিতীয় ধাপের নোট থাকবে."},{title:"ধাপ ৩",note:"🔑 এখানে তৃতীয় ধাপের নোট থাকবে."},{title:"ধাপ ৪",note:"✅ এখানে চতুর্থ ধাপের নোট থাকবে."}];
+var currentStep=0,countdown;
+function showGroups(){document.getElementById("groupList").style.display="block";}
+function startFlow(groupId){document.getElementById("groupList").style.display="none"; document.getElementById("flowContainer").style.display="block"; currentStep=0; loadStep();}
+function loadStep(){document.getElementById("stepTitle").innerText=steps[currentStep].title; document.getElementById("stepNote").innerText=steps[currentStep].note; startTimer();}
+function startTimer(){var timeLeft=10; document.getElementById("timer").innerText=timeLeft; document.getElementById("nextBtn").style.display="none"; countdown=setInterval(function(){timeLeft--; document.getElementById("timer").innerText=timeLeft; if(timeLeft<=0){clearInterval(countdown); document.getElementById("nextBtn").style.display="inline-block";}},1000);}
+function nextStep(){currentStep++; if(currentStep<steps.length){loadStep();} else {document.getElementById("flowContainer").innerHTML='<h3>🎉 সব ধাপ শেষ!</h3><p>এখন আপনি গ্রুপে যোগ দিতে পারবেন।</p><a href="https://t.me/yourgroup" target="_blank"><button style="padding:8px 20px; border:none; border-radius:20px; background:#2575fc; color:#fff; cursor:pointer;">গ্রুপে যান</button></a>';}}
